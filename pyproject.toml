@@ -1,0 +1,22 @@
+[project]
+name = "scta-theme"
+version = "0.1.0"
+description = "The shared look of scta.info: CSS tokens and components, site navigation, Jinja2 layout"
+requires-python = ">=3.12"
+dependencies = ["jinja2"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+scta_theme = ["scta-theme.css", "site.json", "templates/scta_theme/*.html"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
