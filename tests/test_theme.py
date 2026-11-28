@@ -32,7 +32,7 @@ def test_root_relative_without_origin():
 def test_routes_send_prefixes_to_other_apps():
     html = render(PAGE, routes="/docs=http://localhost:8030,/community=http://localhost:8030", origin="http://localhost:8020")
     assert '<a href="http://localhost:8030/docs/">Docs</a>' in html
-    assert '<a href="http://localhost:8030/community/members">Members</a>' in html
+    assert '<a href="http://localhost:8030/community/members/">Members</a>' in html
     assert '<a href="http://localhost:8020/resource/scta">Browse</a>' in html
 
 
