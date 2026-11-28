@@ -1,12 +1,12 @@
 # scta-theme
 
-The shared look of scta.info, used by scta-catalogue and scta-community2 (and any later scta.info app).
+The shared look of scta.info, used by scta-catalogue and scta-docs (and any later scta.info app).
 Read `README.md`, and `../CLAUDE.md` for the ecosystem.
 
 ## Rules
 
 - A change here changes every app. After editing, run the tests here and in the apps that use it
-  (`../scta-catalogue`, `../scta-community2`), and look at a page of each.
+  (`../scta-catalogue`, `../scta-docs`), and look at a page of each.
 - The theme is self-contained: no web fonts, images, external CSS or JS. It is inlined into pages,
   including ones proxied through scta-api.
 - New colours or sizes become `--scta-*` tokens here, not literals in an app.

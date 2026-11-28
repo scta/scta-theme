@@ -202,6 +202,9 @@ a.ext::after { content: "\2009\2197"; font-size: .85em; text-decoration: none; d
 .scta-prose th, .scta-prose td { text-align: left; vertical-align: top; padding: .5rem .7rem; border-bottom: 1px solid var(--scta-rule); }
 .scta-prose th { font: 600 .82rem/1.4 var(--scta-sans); color: var(--scta-ink); background: var(--scta-parchment); }
 .scta-prose img { border: 1px solid var(--scta-rule); border-radius: var(--scta-radius); }
+.scta-prose figure { margin: 1.6rem 0; }
+.scta-prose figure svg { display: block; width: 100%; height: auto; }
+.scta-prose figcaption { font: .82rem/1.5 var(--scta-sans); color: var(--scta-muted); margin-top: .5rem; }
 .scta-prose hr { border: 0; border-top: 1px solid var(--scta-rule); margin: 2rem 0; }
 .scta-prose .admonition { border: 1px solid var(--scta-rule); border-left: 3px solid var(--scta-lapis); background: #fff; padding: .7rem 1rem; border-radius: var(--scta-radius); }
 .scta-prose .admonition-title { font: 600 .8rem/1.4 var(--scta-sans); letter-spacing: .1em; text-transform: uppercase; margin: 0 0 .3rem; }

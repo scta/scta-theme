@@ -1,7 +1,7 @@
 # scta-theme
 
 The shared look of scta.info. scta.info is assembled from several apps behind Traefik
-(scta-catalogue for `/` and `/resource/...`, scta-community2 for `/docs` and `/community`, scta-api for
+(scta-catalogue for `/` and `/resource/...`, scta-docs for `/docs` and `/community`, scta-api for
 the APIs); this package makes them look like one site.
 
 | File | What |

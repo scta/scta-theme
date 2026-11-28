@@ -1,4 +1,4 @@
-"""The shared look of scta.info: one theme for every app (scta-catalogue, scta-community2, ...).
+"""The shared look of scta.info: one theme for every app (scta-catalogue, scta-docs, ...).
 
 An app gets the theme by calling `install(env)` on its Jinja2 environment and extending
 "scta_theme/layout.html". The layout inlines the CSS (no assets needed), and builds the header and
