@@ -25,6 +25,7 @@
       {"label": "Resource API", "href": "/docs/resource-api/"},
       {"label": "SPARQL endpoint", "href": "https://sparql.scta.info"},
       {"label": "IIIF collection", "href": "https://scta.info/iiif/scta/collection"},
+      {"label": "Corpus and models", "href": "/docs/scta-scikit/"},
       {"label": "Texts on GitHub", "href": "https://github.com/scta-texts"}
     ]},
     {"title": "Community", "links": [
