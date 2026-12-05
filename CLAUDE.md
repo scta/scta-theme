@@ -13,4 +13,4 @@ Read `README.md`, and `../CLAUDE.md` for the ecosystem.
 - `site.json` links are site paths (`/docs/`) or full URLs; never a localhost origin. Local ports are
   handled by `SCTA_SITE_ROUTES`.
 - Keep the class names stable (`scta-header`, `scta-mast`, `scta-prose`, ...): apps' templates use them.
-- Git: local repo, no remote yet; don't push.
+- Git: public at github.com/scta/scta-theme (since 2026-12-05).

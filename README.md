@@ -73,5 +73,6 @@ SCTA_SITE_ROUTES="/docs=http://localhost:8030,/community=http://localhost:8030"
 .venv/bin/pytest
 ```
 
-Not on GitHub yet (no remote). Once it is, apps can depend on
-`scta-theme @ git+https://github.com/scta/scta-theme@v0.1.0` instead of a local editable install.
+On GitHub at [scta/scta-theme](https://github.com/scta/scta-theme). Apps could depend on
+`scta-theme @ git+https://github.com/scta/scta-theme@<tag>` instead of a local editable install (none does yet;
+scta-catalogue packs the theme into its image with `scripts/build-image.sh`).
